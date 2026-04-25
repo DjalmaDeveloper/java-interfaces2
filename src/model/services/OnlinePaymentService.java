@@ -1,4 +1,8 @@
 package model.services;
 
-public class PaymentService {
+public interface OnlinePaymentService {
+
+    double paymentFee(double amount);
+
+    double interest(double amount, int months);
 }
